@@ -1,0 +1,81 @@
+schema_version: "1.0"
+datasets:
+  - id: mimic-cxr
+    name: MIMIC-CXR
+    year: 2019
+    modality: Chest X-ray + Reports
+    domain: Radiology
+    scale_label: 377K images
+    scale_k: 377
+    access: Restricted (PhysioNet DUA)
+    url: https://physionet.org/content/mimic-cxr/2.0.0/
+
+  - id: chexpert
+    name: CheXpert
+    year: 2019
+    modality: Chest X-ray + Labels
+    domain: Radiology
+    scale_label: 224K images
+    scale_k: 224
+    access: Public (Registration)
+    url: https://stanfordmlgroup.github.io/competitions/chexpert/
+
+  - id: openi-iu
+    name: Indiana University (Open-i)
+    year: 2016
+    modality: Chest X-ray + Reports
+    domain: Radiology
+    scale_label: 8K reports
+    scale_k: 8
+    access: Public
+    url: https://openi.nlm.nih.gov/
+
+  - id: pubmedvision
+    name: PubMedVision
+    year: 2024
+    modality: Multimodal VQA
+    domain: Multi-Domain
+    scale_label: 1,300K VQA pairs
+    scale_k: 1300
+    access: Public
+    url: https://github.com/FreedomIntelligence/PubMedVision
+
+  - id: ham10000
+    name: HAM10000
+    year: 2018
+    modality: Dermoscopy
+    domain: Dermatology
+    scale_label: 10K images
+    scale_k: 10
+    access: Public
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DBW86T
+
+  - id: tcga
+    name: TCGA
+    year: 2013
+    modality: Whole-Slide Pathology + Genomics
+    domain: Oncology
+    scale_label: 30K+ slides
+    scale_k: 30
+    access: Public / Controlled Tier
+    url: https://www.cancer.gov/ccg/research/genome-sequencing/tcga
+
+  - id: camelyon
+    name: Camelyon16 / 17
+    year: 2016
+    modality: Whole-Slide Pathology
+    domain: Pathology
+    scale_label: 1.4K WSI
+    scale_k: 1.4
+    access: Public
+    url: https://camelyon16.grand-challenge.org/
+
+  - id: isic
+    name: ISIC Archive
+    year: 2016
+    modality: Dermoscopy
+    domain: Dermatology
+    scale_label: 80K+ images
+    scale_k: 80
+    access: Public
+    url: https://www.isic-archive.com/

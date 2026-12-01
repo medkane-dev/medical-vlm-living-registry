@@ -1,0 +1,172 @@
+{
+  "synced_at_utc": "2026-12-01T12:23:11Z",
+  "sources": {
+    "openalex": {
+      "status": "ok",
+      "total_matching_works": 97771,
+      "latest": [
+        {
+          "id": "https://openalex.org/W7239372089",
+          "title": "A Music-Educational Theory of Relativity: Elements of Thoughtful Music Teaching",
+          "publication_year": 2027,
+          "publication_date": "2027-02-17",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.24415/9789400606050"
+        },
+        {
+          "id": "https://openalex.org/W4404310895",
+          "title": "Transferring Knowledge from High-Quality to Low-Quality MRI for Adult Glioma Diagnosis",
+          "publication_year": 2027,
+          "publication_date": "2027-02-02",
+          "cited_by_count": 6,
+          "doi": "https://doi.org/10.1007/978-3-032-31709-4_23"
+        },
+        {
+          "id": "https://openalex.org/W4405627060",
+          "title": "Parameter-Efficient Fine-Tuning for Improved Convolutional Baseline for Brain Tumor Segmentation in Sub-saharan Africa Adult Glioma Dataset",
+          "publication_year": 2027,
+          "publication_date": "2027-02-02",
+          "cited_by_count": 7,
+          "doi": "https://doi.org/10.1007/978-3-032-31709-4_33"
+        },
+        {
+          "id": "https://openalex.org/W7170805703",
+          "title": "M3-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data",
+          "publication_year": 2027,
+          "publication_date": "2027-02-02",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.1007/978-3-032-35064-0_23"
+        },
+        {
+          "id": "https://openalex.org/W7169837770",
+          "title": "Federated Transfer Learning with Ensemble-Based Optimized Client Weighting for Binary Brain Tumor Detection from MRI Images",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.5829/ije.2027.40.02b.19"
+        },
+        {
+          "id": "https://openalex.org/W7221657219",
+          "title": "Intelligent Large-Scale IoT: A Survey on Architectures, Learning, and Autonomous Decision-Making",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.32604/cmc.2026.088027"
+        },
+        {
+          "id": "https://openalex.org/W7223097101",
+          "title": "Closed-Loop Edge Intelligence: A Self-Adaptive Multimodal Authentication Framework for Conversational Systems",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.32604/cmc.2026.083113"
+        },
+        {
+          "id": "https://openalex.org/W7224128722",
+          "title": "MuDAST: A Multi-Modal Domain-Adaptive Transformer for Predictive Analytics in Critical Care",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.32604/cmc.2026.085630"
+        },
+        {
+          "id": "https://openalex.org/W7225919679",
+          "title": "Community cultural wealth in general chemistry: how students from historically marginalized groups leverage their assets in first-year chemistry",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.1039/d6rp00332j"
+        },
+        {
+          "id": "https://openalex.org/W7238089189",
+          "title": "Attention-Driven Object-Wise Colorization with a Pix2Pix-Based Conditional Generative Adversarial Network",
+          "publication_year": 2027,
+          "publication_date": "2027-01-01",
+          "cited_by_count": 0,
+          "doi": "https://doi.org/10.5829/ije.2027.40.06c.05"
+        }
+      ]
+    },
+    "arxiv": {
+      "status": "ok",
+      "latest_preprints": [
+        {
+          "id": "http://arxiv.org/abs/2611.40527v1",
+          "title": "Adversarial Vulnerability of Relational Reasoning in LVLMs",
+          "published": "2026-11-30"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.36166v1",
+          "title": "Think More or Look Again? Training-Free Test-Time Scaling for Multi-Image Medical Reasoning",
+          "published": "2026-11-26"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.29934v1",
+          "title": "Benchmarking VLM Medical Hallucination across 5 Modalities",
+          "published": "2026-11-23"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.28986v1",
+          "title": "CLASP: Complementary Layer Selection and Profiling for Zero-Shot OOD Detection using Vision-Language Models",
+          "published": "2026-11-21"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.27050v1",
+          "title": "Towards Text-Mask Consistency in Medical Image Segmentation",
+          "published": "2026-11-20"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.26936v1",
+          "title": "SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models",
+          "published": "2026-11-20"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.25840v1",
+          "title": "Harnessing Medical Visual-Language Models with Agentic Evidence Management",
+          "published": "2026-11-19"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.23484v1",
+          "title": "Reference-Guided Data Curation for 3D Medical Vision-Language Pretraining",
+          "published": "2026-11-17"
+        }
+      ]
+    },
+    "openfda_510k": {
+      "status": "ok",
+      "total_matching_510k": 74,
+      "latest": [
+        {
+          "k_number": "K260092",
+          "device_name": "Vista AI Scan",
+          "applicant": "Vista AI, Inc.",
+          "decision_date": "2026-10-07"
+        },
+        {
+          "k_number": "K261677",
+          "device_name": "Artificial Intelligence Renal Assessment (AIRA) Version 1",
+          "applicant": "Aramis Global AI Consultancies, LLC",
+          "decision_date": "2026-09-15"
+        },
+        {
+          "k_number": "K261641",
+          "device_name": "Lower Limb AI (LLAI)",
+          "applicant": "AI Planning Logic, Inc.",
+          "decision_date": "2026-08-18"
+        },
+        {
+          "k_number": "K261306",
+          "device_name": "AI Contouring (VA10A)",
+          "applicant": "Varian Medical Systems",
+          "decision_date": "2026-07-10"
+        },
+        {
+          "k_number": "K260077",
+          "device_name": "OrthoGrid Hip AI\u00ae 4.0",
+          "applicant": "OrthoGrid Systems, Inc.",
+          "decision_date": "2026-05-29"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,242 @@
+schema_version: "1.0"
+last_curated: "2026-12-01"
+models:
+  - id: medclip
+    name: MedCLIP
+    year: 2022
+    venue: EMNLP
+    category: Contrastive
+    modality: Chest X-ray
+    architecture: Contrastive Vision-Language
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Embedding Similarity
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2210.10163
+    key_metric: SOTA zero-shot medical image-text alignment
+
+  - id: gloria
+    name: GLoRIA
+    year: 2021
+    venue: ICCV
+    category: Contrastive
+    modality: Chest X-ray
+    architecture: Global-Local Contrastive
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Cross-Modal Attention
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://openaccess.thecvf.com/content/ICCV2021/html/Huang_GLoRIA_A_Multimodal_Global-Local_Representation_Learning_Framework_for_Label-Efficient_Medical_ICCV_2021_paper.html
+    key_metric: Label-efficient global-local representation learning
+
+  - id: pmc-clip
+    name: PMC-CLIP
+    year: 2023
+    venue: MICCAI / arXiv
+    category: Contrastive
+    modality: Multi-Modal Biomedical
+    architecture: Contrastive Vision-Language
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Embedding Similarity
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2303.07240
+    key_metric: 1.6M biomedical image-caption pretraining corpus
+
+  - id: contextual-net
+    name: ConTEXTual Net
+    year: 2023
+    venue: JDI
+    category: Contrastive
+    modality: Chest X-ray
+    architecture: Vision-Language Segmentation
+    open_weights: false
+    rag_enabled: false
+    interpretability_type: Cross-Attention Mask
+    clinical_validation: Expert Reader Study
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://link.springer.com/article/10.1007/s10278-023-00776-5
+    key_metric: 71% expert score on pneumothorax segmentation
+
+  - id: llava-med
+    name: LLaVA-Med
+    year: 2023
+    venue: NeurIPS
+    category: Generative
+    modality: Multi-Modal Biomedical
+    architecture: 7B Instruction-Tuned VLM
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Textual Rationale
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2306.00890
+    key_metric: 92.6% reported VQA-RAD benchmark score (survey)
+
+  - id: med-flamingo
+    name: Med-Flamingo
+    year: 2023
+    venue: ML4H / arXiv
+    category: Generative
+    modality: Multi-Modal Biomedical
+    architecture: Few-Shot Multimodal VLM
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: In-Context Examples
+    clinical_validation: Expert Reader Study
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2307.15189
+    key_metric: Multimodal few-shot medical VQA adaptation
+
+  - id: huatuogpt-vision
+    name: HuatuoGPT-Vision
+    year: 2024
+    venue: arXiv
+    category: Generative
+    modality: Multi-Modal Biomedical
+    architecture: Large Medical VLM
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Textual Rationale
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2406.19280
+    key_metric: Trained on 1.3M PubMedVision VQA pairs
+
+  - id: radfound
+    name: RadFound
+    year: 2023
+    venue: arXiv
+    category: Generative
+    modality: Radiology
+    architecture: Radiology Foundation Model
+    open_weights: false
+    rag_enabled: false
+    interpretability_type: Attention Maps
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: false
+    paper_url: ""
+    key_metric: 94.3% CheXpert AUC (reported in source survey; URL flagged)
+
+  - id: medgemma
+    name: MedGemma
+    year: 2025
+    venue: Google DeepMind
+    category: Generative
+    modality: Multi-Modal Biomedical
+    architecture: 4B / 27B Open Medical VLM
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Textual Rationale
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://developers.google.com/health-ai-developer-foundations/medgemma
+    key_metric: Open-weight Gemma-based clinical vision-language family
+
+  - id: mmed-rag
+    name: MMed-RAG
+    year: 2024
+    venue: ICLR / arXiv
+    category: RAG-Enhanced
+    modality: Multi-Modal Biomedical
+    architecture: Domain-Aware Multimodal RAG
+    open_weights: true
+    rag_enabled: true
+    interpretability_type: Retrieved Evidence Grounding
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2410.13085
+    key_metric: 91.8% factual accuracy (+43% over base VLM in survey)
+
+  - id: rule-rag
+    name: RULE
+    year: 2024
+    venue: EMNLP / arXiv
+    category: RAG-Enhanced
+    modality: Multi-Modal Biomedical
+    architecture: Preference-Tuned Multimodal RAG
+    open_weights: true
+    rag_enabled: true
+    interpretability_type: Calibrated Retrieval Grounding
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2407.19002
+    key_metric: 93.1% factual accuracy (+47% over base VLM in survey)
+
+  - id: medrag
+    name: MedRAG
+    year: 2024
+    venue: ACL Findings / arXiv
+    category: RAG-Enhanced
+    modality: Clinical Text + QA
+    architecture: Systematic Medical RAG Toolkit
+    open_weights: true
+    rag_enabled: true
+    interpretability_type: Source Citation Grounding
+    clinical_validation: Retrospective Benchmark
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://arxiv.org/abs/2402.13178
+    key_metric: +18% diagnostic QA accuracy on MIRAGE benchmark
+
+  - id: pathchat
+    name: PathChat
+    year: 2024
+    venue: Nature
+    category: Generative
+    modality: Histopathology
+    architecture: Vision-Language Pathology Copilot
+    open_weights: false
+    rag_enabled: false
+    interpretability_type: Interactive Multimodal Dialogue
+    clinical_validation: Expert Reader Study
+    fda_clearance_status: Research Prototype
+    link_verified: true
+    paper_url: https://www.nature.com/articles/s41586-024-07618-3
+    key_metric: Expert-level multimodal pathology consultation
+
+  - id: ramds
+    name: RAMDS
+    year: 2024
+    venue: Clinical Deployment Study
+    category: Clinical Deployment
+    modality: Breast Ultrasound
+    architecture: Case-Retrieval Clinical Assistant
+    open_weights: false
+    rag_enabled: true
+    interpretability_type: Similar-Case Retrieval
+    clinical_validation: Prospective Clinical Study
+    fda_clearance_status: Hospital Study (Non-510k)
+    link_verified: false
+    paper_url: ""
+    key_metric: 78% physician confidence, +21% sensitivity (survey; URL flagged)
+
+  - id: concept-cbm
+    name: Medical Concept Bottleneck (CBM)
+    year: 2023
+    venue: MICCAI / NeurIPS
+    category: Interpretability
+    modality: Radiology / Dermatology
+    architecture: Concept Bottleneck + VLM
+    open_weights: true
+    rag_enabled: false
+    interpretability_type: Explicit Clinical Concepts
+    clinical_validation: Expert Reader Study
+    fda_clearance_status: Research Prototype
+    link_verified: false
+    paper_url: ""
+    key_metric: 82% expert trust score with -1.5% accuracy trade-off (survey; URL flagged)

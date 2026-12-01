@@ -1,0 +1,17 @@
+schema_version: "1.0"
+rag_benchmarks:
+  - system: Baseline VLM
+    factual_accuracy: 64.2
+    retrieval_quality: null
+    clinical_relevance: 72.1
+    overall_score: 68.1
+  - system: MMed-RAG
+    factual_accuracy: 91.8
+    retrieval_quality: 89.2
+    clinical_relevance: 85.7
+    overall_score: 88.9
+  - system: RULE
+    factual_accuracy: 93.1
+    retrieval_quality: 87.5
+    clinical_relevance: 88.3
+    overall_score: 89.6
